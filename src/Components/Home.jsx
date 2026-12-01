@@ -14,7 +14,6 @@ const Home = () => {
         <Hero />
         <About />
         <Projects />
-        <Pricing />
         <Certifications />
         <Contact />
       </main>

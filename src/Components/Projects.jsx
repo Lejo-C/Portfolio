@@ -5,9 +5,22 @@ import { ExternalLink, Github, ArrowUpRight } from "lucide-react";
 import gym from "../assets/gym.png";
 import ecommerces from "../assets/ecommerces.png";
 import saas from "../assets/saas.png";
+import pikachu from "../assets/pikachu.png";
+
 
 const Projects = () => {
     const projects = [
+        {
+            title: "Pikachu",
+            category: "Animated Landing Page",
+            description:
+                "A creative animated React landing page focused on smooth motion, interactive transitions, and modern responsive design.",
+            image: pikachu,
+            demo: "https://pikachuanimated.netlify.app/",
+            github:
+                "https://github.com/Lejo-C/Business/tree/main/pikachu",
+            tags: ["Pikachu", "Tailwind CSS", "React", "Responsive UI"],
+        },
         {
             title: "PRO GYM",
             category: "Marketing / Landing Page",
